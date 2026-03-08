@@ -1,0 +1,21 @@
+# Backend
+backend/target/
+backend/.mvn/wrapper/maven-wrapper.jar
+backend/.idea
+backend/*.iws
+backend/*.iml
+backend/*.ipr
+backend/.vscode/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/*.local
+frontend/.vscode/
+frontend/.idea
+frontend/.DS_Store
+
+# Brain/Artifacts (excluding these from the code repo)
+.gemini/
+brain/
